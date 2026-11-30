@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "city.promenade/promenade",
+  "title": "Promenade — New York City Walks",
+  "description": "Sunlit, quiet, tree-lined NYC walks with historic architecture and neighborhood stops.",
+  "version": "1.0.1",
+  "websiteUrl": "https://promenade.city",
+  "repository": {
+    "url": "https://github.com/promenade-labs/promenade-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://promenade.city/mcp"
+    }
+  ]
+}

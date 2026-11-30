@@ -1,0 +1,8 @@
+description = "Plan a sunlit, quiet, tree-lined New York City walk or circular loop with Promenade"
+prompt = """
+Use the `promenade` MCP server tools (`plan_nyc_walk` for point-to-point walks, `plan_flanerie_loop` for circular loops, `lookup_lpc_landmarks`, or `find_verified_stop`) to fulfill this NYC walking request:
+
+{{args}}
+
+Include the clickable `https://promenade.city/...` map link from the tool response so the user can open the interactive sunlit street map and mobile compass.
+"""

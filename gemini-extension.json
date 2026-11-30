@@ -1,0 +1,15 @@
+{
+  "name": "promenade",
+  "version": "1.0.1",
+  "description": "Plan sunlit, quiet, tree-lined New York City walks with historic architecture, neighborhood stops, and Field Book sync.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "promenade": {
+      "httpUrl": "https://promenade.city/mcp",
+      "oauth": {
+        "enabled": true,
+        "scopes": ["walks:read", "field_book:read", "field_book:write"]
+      }
+    }
+  }
+}

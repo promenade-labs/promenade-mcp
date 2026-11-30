@@ -1,0 +1,30 @@
+{
+  "name": "promenade",
+  "version": "1.0.1",
+  "description": "Plan sunlit, quiet, tree-lined New York City walks with Landmarks Preservation Commission architecture, neighborhood stops, and Field Book sync.",
+  "author": {
+    "name": "Promenade Labs",
+    "url": "https://promenade.city"
+  },
+  "homepage": "https://promenade.city",
+  "repository": "https://github.com/promenade-labs/promenade-mcp",
+  "license": "MIT",
+  "keywords": ["nyc", "walking", "architecture", "routes", "maps", "travel"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Promenade — NYC Walks",
+    "shortDescription": "Sunlit, quiet, tree-lined NYC walks with historic landmarks & neighborhood stops.",
+    "longDescription": "Plan point-to-point walks and circular Flânerie loops across all five boroughs of New York City, weighted for direct sunlight, street trees, quiet blocks, flat or hilly grades, LPC historic architecture, and independent cafés or bookshops.",
+    "developerName": "Promenade Labs",
+    "category": "Travel",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://promenade.city",
+    "privacyPolicyURL": "https://promenade.city/privacy",
+    "defaultPrompt": [
+      "Plan a sunny afternoon walk from Washington Square Park to the Hudson with a coffee stop",
+      "Give me a 35-minute quiet brownstone loop in Brooklyn Heights",
+      "What designated historic landmarks are near Gramercy Park?"
+    ]
+  }
+}

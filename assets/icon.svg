@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="Promenade">
+  <rect width="256" height="256" rx="48" fill="#FAF5F0"/>
+  <circle cx="128" cy="128" r="84" fill="none" stroke="#141D29" stroke-width="8"/>
+  <circle cx="128" cy="128" r="64" fill="none" stroke="#D89622" stroke-width="3" stroke-dasharray="6 6"/>
+  <polygon points="128,52 146,128 128,114 110,128" fill="#D89622"/>
+  <polygon points="128,204 146,128 128,142 110,128" fill="#141D29"/>
+  <circle cx="128" cy="128" r="8" fill="#FAF5F0" stroke="#141D29" stroke-width="4"/>
+</svg>

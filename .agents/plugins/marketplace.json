@@ -1,0 +1,18 @@
+{
+  "name": "promenade",
+  "owner": {
+    "name": "Promenade Labs",
+    "url": "https://promenade.city"
+  },
+  "metadata": {
+    "description": "Official Promenade Labs NYC walking routes, historic architecture, and Field Book connector."
+  },
+  "plugins": [
+    {
+      "name": "promenade",
+      "version": "1.0.1",
+      "description": "Plan sunlit, quiet, tree-lined New York City walks with historic landmarks and neighborhood stops.",
+      "source": "./"
+    }
+  ]
+}

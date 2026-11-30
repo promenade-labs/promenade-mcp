@@ -1,0 +1,15 @@
+{
+  "name": "promenade",
+  "version": "1.0.1",
+  "description": "Plan sunlit, quiet, tree-lined New York City walks with Landmarks Preservation Commission architecture, neighborhood stops, and Field Book sync.",
+  "author": {
+    "name": "Promenade Labs",
+    "url": "https://promenade.city"
+  },
+  "homepage": "https://promenade.city",
+  "repository": "https://github.com/promenade-labs/promenade-mcp",
+  "privacyPolicyUrl": "https://promenade.city/privacy",
+  "license": "MIT",
+  "keywords": ["nyc", "walking", "architecture", "routes", "maps", "travel"],
+  "mcpServers": "./.mcp.json"
+}

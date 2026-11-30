@@ -1,0 +1,22 @@
+# Smithery listing for Promenade: an externally hosted remote MCP server.
+# Promenade already runs Streamable HTTP at the URL below, so Smithery builds
+# no container. Publish it at https://smithery.ai/new by choosing the URL
+# option and entering the same endpoint.
+name: promenade
+displayName: Promenade — New York City Walks
+description: Sunlit, quiet, tree-lined NYC walks with historic architecture and neighborhood stops.
+homepage: https://promenade.city
+repository: https://github.com/promenade-labs/promenade-mcp
+remote:
+  type: http
+  transport: streamable-http
+  url: https://promenade.city/mcp
+  auth:
+    required: false
+    oauth:
+      resourceMetadata: https://promenade.city/.well-known/oauth-protected-resource
+      authorizationServer: https://promenade.city/.well-known/oauth-authorization-server
+      scopes:
+        - walks:read
+        - field_book:read
+        - field_book:write
