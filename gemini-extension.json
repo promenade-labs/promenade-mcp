@@ -1,7 +1,7 @@
 {
   "name": "promenade",
   "version": "1.0.1",
-  "description": "Plan sunlit, quiet, tree-lined New York City walks with historic architecture, neighborhood stops, and Field Book sync.",
+  "description": "Plan sunlit, quiet, tree-lined New York City walks with historic architecture, neighborhood stops, and saved walks.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
     "promenade": {

@@ -1,8 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="Promenade">
-  <rect width="256" height="256" rx="48" fill="#FAF5F0"/>
-  <circle cx="128" cy="128" r="84" fill="none" stroke="#141D29" stroke-width="8"/>
-  <circle cx="128" cy="128" r="64" fill="none" stroke="#D89622" stroke-width="3" stroke-dasharray="6 6"/>
-  <polygon points="128,52 146,128 128,114 110,128" fill="#D89622"/>
-  <polygon points="128,204 146,128 128,142 110,128" fill="#141D29"/>
-  <circle cx="128" cy="128" r="8" fill="#FAF5F0" stroke="#141D29" stroke-width="4"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-labelledby="title desc">
+  <title id="title">Promenade</title>
+  <desc id="desc">The letter P drawn with street lights, black on the warm white of a lamp.</desc>
+  <!-- App icon master. Full square: the platform cuts the corners. -->
+  <rect width="1024" height="1024" fill="#FFC78B"/>
+  <!-- Mark "Sunlit swell" in its 48 x 48 grid coordinates.
+       In the icon the mark is 60% of the height and its box is centred. -->
+  <g fill="#000" transform="translate(150.19 149.36) scale(15.107)">
+    <!-- The walk: ten lights that grow as the walk leaves the direct way. -->
+    <circle cx="14.6" cy="7.52" r="2.12"/>
+    <circle cx="20.96" cy="6.06" r="2.39"/>
+    <circle cx="27.75" cy="8.33" r="2.7"/>
+    <circle cx="32.45" cy="14.59" r="2.97"/>
+    <circle cx="32.45" cy="22.71" r="2.97"/>
+    <circle cx="27.75" cy="28.97" r="2.7"/>
+    <circle cx="20.96" cy="31.24" r="2.39"/>
+    <circle cx="14.6" cy="29.78" r="2.12"/>
+    <circle cx="14.6" cy="36" r="2.12"/>
+    <circle cx="14.6" cy="42.22" r="2.12"/>
+    <!-- The direct way: three small lights in the stem. -->
+    <circle cx="14.6" cy="13.43" r="1.6"/>
+    <circle cx="14.6" cy="18.65" r="1.6"/>
+    <circle cx="14.6" cy="23.87" r="1.6"/>
+  </g>
 </svg>

@@ -18,5 +18,5 @@ Use the `promenade` MCP server (`https://promenade.city/mcp`) to plan walks acro
    - Look up designated NYC Landmarks Preservation Commission buildings (architect, year, style) or vetted independent cafés, bakeries, bookshops, and gardens near any NYC address or park.
 4. **Curated library (`list_curated_walks`):**
    - Browse 85+ pre-solved walks across all five boroughs with canonical `/p/{slug}` links.
-5. **Personal Field Book (`list_saved_walks`, `save_walk`):**
+5. **Saved walks (`list_saved_walks`, `save_walk`):**
    - Call ONLY when the user asks to view or save personal walks. Prompts standard OAuth 2.1 sign-in if the user has not linked their Promenade account yet.

@@ -5,7 +5,7 @@ Plan sunlit, quiet, tree-lined walks and circular Flânerie loops across all fiv
 - **Website & Interactive Map:** [https://promenade.city](https://promenade.city)
 - **Privacy Policy & Support:** [Privacy Policy](https://promenade.city/privacy) · [Support](https://promenade.city/support)
 - **Remote Streamable HTTP MCP Endpoint:** `https://promenade.city/mcp`
-- **Authentication:** Works immediately with **no login required** for 85+ pre-solved NYC walks, landmark lookups, neighborhood stops, and clickable map links. Optional **OAuth 2.1 + PKCE** links your Promenade Field Book (`list_saved_walks`, `save_walk`, and live custom routing).
+- **Authentication:** Works immediately with **no login required** for 85+ pre-solved NYC walks, landmark lookups, neighborhood stops, and clickable map links. Optional **OAuth 2.1 + PKCE** connects your Promenade account (`list_saved_walks`, `save_walk`, and live custom routing).
 
 ---
 
@@ -37,7 +37,7 @@ gemini extensions install https://github.com/promenade-labs/promenade-mcp
 ```
 
 ### Claude.ai & ChatGPT Connectors
-Add `https://promenade.city/mcp` as a custom Remote MCP Connector. Curated walks and corridor discovery work without signing in; connecting your Promenade account via OAuth unlocks personal Field Book sync and live custom route solving.
+Add `https://promenade.city/mcp` as a custom Remote MCP Connector. Curated walks and corridor discovery work without signing in; connecting your Promenade account via OAuth unlocks saved walks and live custom route solving.
 
 ---
 
@@ -50,5 +50,5 @@ Add `https://promenade.city/mcp` as a custom Remote MCP Connector. Curated walks
 | `lookup_lpc_landmarks` | Public | Designated NYC Landmarks Preservation Commission buildings near a place |
 | `find_verified_stop` | Public | Independent cafés, bakeries, bookshops, galleries, and gardens near a place |
 | `list_curated_walks` | Public | Browse 85+ pre-solved walks across Manhattan, Brooklyn, Queens, Bronx, and Staten Island |
-| `list_saved_walks` | OAuth 2.1 | List walks saved in your Promenade Field Book |
-| `save_walk` | OAuth 2.1 | Save a walk to your Promenade Field Book |
+| `list_saved_walks` | OAuth 2.1 | List walks saved to your Promenade account |
+| `save_walk` | OAuth 2.1 | Save a walk to your Promenade account |
