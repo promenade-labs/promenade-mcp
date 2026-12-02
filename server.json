@@ -3,8 +3,15 @@
   "name": "city.promenade/promenade",
   "title": "Promenade — New York City Walks",
   "description": "Sunlit, quiet, tree-lined NYC walks with historic architecture and neighborhood stops.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "websiteUrl": "https://promenade.city",
+  "icons": [
+    {
+      "src": "https://promenade.city/static/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
   "repository": {
     "url": "https://github.com/promenade-labs/promenade-mcp",
     "source": "github"

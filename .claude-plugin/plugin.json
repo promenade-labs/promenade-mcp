@@ -1,7 +1,7 @@
 {
   "name": "promenade",
-  "version": "1.0.1",
-  "description": "Plan sunlit, quiet, tree-lined New York City walks with Landmarks Preservation Commission architecture, neighborhood stops, and Field Book sync.",
+  "version": "1.0.2",
+  "description": "Plan sunlit, quiet, tree-lined New York City walks with Landmarks Preservation Commission architecture, neighborhood stops, and saved walks.",
   "author": {
     "name": "Promenade Labs",
     "url": "https://promenade.city"

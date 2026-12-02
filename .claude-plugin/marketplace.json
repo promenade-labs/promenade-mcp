@@ -5,14 +5,14 @@
     "url": "https://promenade.city"
   },
   "metadata": {
-    "description": "Official Promenade Labs NYC walking routes, historic architecture, and Field Book connector."
+    "description": "Official Promenade Labs connector for NYC walking routes, historic architecture, and saved walks."
   },
   "plugins": [
     {
       "name": "promenade",
       "source": "./",
       "description": "Plan sunlit, quiet, tree-lined New York City walks with historic landmarks and neighborhood stops.",
-      "version": "1.0.1"
+      "version": "1.0.2"
     }
   ]
 }

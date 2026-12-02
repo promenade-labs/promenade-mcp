@@ -1,7 +1,7 @@
 {
   "name": "promenade",
-  "version": "1.0.1",
-  "description": "Plan sunlit, quiet, tree-lined New York City walks with Landmarks Preservation Commission architecture, neighborhood stops, and Field Book sync.",
+  "version": "1.0.2",
+  "description": "Plan sunlit, quiet, tree-lined New York City walks with Landmarks Preservation Commission architecture, neighborhood stops, and saved walks.",
   "author": {
     "name": "Promenade Labs",
     "url": "https://promenade.city"
@@ -22,9 +22,11 @@
     "websiteURL": "https://promenade.city",
     "privacyPolicyURL": "https://promenade.city/privacy",
     "defaultPrompt": [
-      "Plan a sunny afternoon walk from Washington Square Park to the Hudson with a coffee stop",
+      "Plan a sunny walk from Grand Army Plaza to Carroll Park",
       "Give me a 35-minute quiet brownstone loop in Brooklyn Heights",
-      "What designated historic landmarks are near Gramercy Park?"
-    ]
+      "What designated landmarks are near Brooklyn Borough Hall?"
+    ],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
   }
 }
