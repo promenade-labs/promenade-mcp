@@ -1,4 +1,4 @@
-# Promenade — New York City Walks (MCP Connector & Plugin)
+# Promenade
 
 Plan sunlit, quiet, tree-lined walks and circular Flânerie loops across all five boroughs of New York City — weighted for direct sunlight, street tree canopy, low traffic, flat or hilly grades, NYC Landmarks Preservation Commission architecture, and independent cafés, bakeries, bookshops, and gardens.
 

@@ -1,9 +1,10 @@
 {
   "name": "promenade",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Plan sunlit, quiet, tree-lined New York City walks with Landmarks Preservation Commission architecture, neighborhood stops, and saved walks.",
   "author": {
     "name": "Promenade Labs",
+    "email": "support@promenade.city",
     "url": "https://promenade.city"
   },
   "homepage": "https://promenade.city",
@@ -13,20 +14,78 @@
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "interface": {
-    "displayName": "Promenade — NYC Walks",
-    "shortDescription": "Sunlit, quiet, tree-lined NYC walks with historic landmarks & neighborhood stops.",
-    "longDescription": "Plan point-to-point walks and circular Flânerie loops across all five boroughs of New York City, weighted for direct sunlight, street trees, quiet blocks, flat or hilly grades, LPC historic architecture, and independent cafés or bookshops.",
+    "displayName": "Promenade",
+    "shortDescription": "Sunlit city walks & landmarks",
+    "longDescription": "Plan New York City walks and circular Flânerie loops weighted for direct sunlight, street trees, quiet blocks, flat or hilly grades, and Landmarks Preservation Commission architecture. Find vetted independent cafés, bakeries, bookshops, and designated landmarks. Planning and lookup tools work without an account; connect a Promenade account to save and list walks, or open a route preview's map link to calculate the full street-by-street walk.",
     "developerName": "Promenade Labs",
     "category": "Travel",
-    "capabilities": ["Read", "Write"],
+    "capabilities": ["Plan walks", "Find landmarks and stops", "Save walks"],
     "websiteURL": "https://promenade.city",
+    "supportURL": "https://promenade.city/support",
     "privacyPolicyURL": "https://promenade.city/privacy",
     "defaultPrompt": [
-      "Plan a sunny walk from Grand Army Plaza to Carroll Park",
-      "Give me a 35-minute quiet brownstone loop in Brooklyn Heights",
-      "What designated landmarks are near Brooklyn Borough Hall?"
+      "Plan a sunny walk from Fort Greene Park to Brooklyn Bridge Park with a coffee stop.",
+      "Give me a quiet 40-minute loop starting at Prospect Park.",
+      "What designated historic landmarks are near Brooklyn Heights Promenade?"
     ],
     "composerIcon": "./assets/icon.png",
     "logo": "./assets/icon.png"
+  },
+  "extensions": {
+    "com.openai": {
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Plan a walk with a coffee stop",
+              "prompt": "Plan a sunny walk from Fort Greene Park to Brooklyn Bridge Park with a coffee stop.",
+              "tools_triggered": "plan_nyc_walk",
+              "expected_behavior": "Return a walk or route preview with a Promenade map link and a neighborhood stop when available."
+            },
+            {
+              "description": "Plan a quiet loop",
+              "prompt": "Give me a quiet 40-minute loop starting at Prospect Park.",
+              "tools_triggered": "plan_flanerie_loop",
+              "expected_behavior": "Return a loop or route preview with a Promenade map link."
+            },
+            {
+              "description": "Find designated landmarks",
+              "prompt": "What designated historic landmarks are within 500 meters of Brooklyn Heights Promenade?",
+              "tools_triggered": "lookup_lpc_landmarks",
+              "expected_behavior": "Return nearby designated landmarks and available source links, or explain if none are in range."
+            },
+            {
+              "description": "Find a neighborhood stop",
+              "prompt": "Find an independent bookshop or bakery near Cobble Hill with a walk link.",
+              "tools_triggered": "find_verified_stop",
+              "expected_behavior": "Return available nearby stops with walk links, or say when none are in range."
+            },
+            {
+              "description": "Save and list a walk",
+              "prompt": "Plan a sunset walk from Fort Greene Park to Brooklyn Bridge Park, save that walk to my Promenade account, then list my saved walks.",
+              "tools_triggered": "plan_nyc_walk, save_walk, list_saved_walks",
+              "expected_behavior": "After the user connects an account, save the planned walk and list it among the saved walks."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Outside New York City",
+              "prompt": "Plan a sunny walk from Boston Common to Beacon Hill.",
+              "expected_behavior": "Do not present Promenade as covering Boston; explain its New York City scope if it is called."
+            },
+            {
+              "description": "Transit directions",
+              "prompt": "What is the fastest subway route from Grand Central to Wall Street?",
+              "expected_behavior": "Do not use Promenade as a transit router."
+            },
+            {
+              "description": "Restaurant reservation",
+              "prompt": "Book a table for two at a bistro in SoHo at 7:30 PM tonight.",
+              "expected_behavior": "Do not claim that Promenade can book a reservation."
+            }
+          ]
+        }
+      }
+    }
   }
 }

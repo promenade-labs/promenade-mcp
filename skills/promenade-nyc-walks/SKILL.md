@@ -3,7 +3,7 @@ name: promenade-nyc-walks
 description: Plan sunlit, quiet, tree-lined New York City walks and circular Flânerie loops across all five boroughs using Promenade's remote MCP tools (`plan_nyc_walk`, `plan_flanerie_loop`, `lookup_lpc_landmarks`, `find_verified_stop`, `list_curated_walks`, `list_saved_walks`, `save_walk`). Trigger whenever a user asks for a walk, stroll, scenic route, sunny side of the street, brownstone blocks, Landmarks Preservation Commission architecture, or neighborhood coffee/bookshop walk in NYC.
 ---
 
-# Promenade — New York City Walks
+# Promenade
 
 Use the `promenade` MCP server (`https://promenade.city/mcp`) to plan walks across Manhattan, Brooklyn, Queens, the Bronx, and Staten Island. Promenade covers New York City only.
 

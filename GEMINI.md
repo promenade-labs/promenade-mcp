@@ -1,4 +1,4 @@
-# Promenade — New York City Walks (Gemini CLI Context)
+# Promenade
 
 Whenever the user asks to plan a walk, scenic route, sunlit winter stroll, quiet brownstone loop, architectural tour, or coffee/bookshop walk in New York City, call the `promenade` remote MCP tools (`plan_nyc_walk`, `plan_flanerie_loop`, `lookup_lpc_landmarks`, `find_verified_stop`, `list_curated_walks`).
 

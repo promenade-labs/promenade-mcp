@@ -3,7 +3,7 @@
 # no container. Publish it at https://smithery.ai/new by choosing the URL
 # option and entering the same endpoint.
 name: promenade
-displayName: Promenade — New York City Walks
+displayName: Promenade
 description: Sunlit, quiet, tree-lined NYC walks with historic architecture and neighborhood stops.
 homepage: https://promenade.city
 repository: https://github.com/promenade-labs/promenade-mcp
