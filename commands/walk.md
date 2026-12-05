@@ -1,9 +1,9 @@
 ---
 name: walk
-description: Plan a sunlit, quiet, tree-lined New York City walk or circular loop with Promenade
+description: Plan a sunlit, quiet, tree-lined walk or loop with Promenade
 ---
 
-Plan a New York City walk matching the user's request (`$ARGUMENTS`) using the `promenade` MCP tools:
+Plan a walk matching the user's request (`$ARGUMENTS`) using the `promenade` MCP tools. For a city outside New York City, pass the `metro` ID advertised by the server.
 
 1. **Point-to-point walks:** call `plan_nyc_walk` (`from`, `to`, optional `spare_minutes`, `prefer` as an array such as `["sun", "quiet"]`, `stop`, `stay_in`, `when`, `date`).
 2. **Circular loops:** call `plan_flanerie_loop` (`start`, optional `minutes`, `prefer` array, `stop`, `stay_in`, `when`, `date`).

@@ -1,7 +1,7 @@
 {
   "name": "promenade",
-  "version": "1.0.4",
-  "description": "Plan sunlit, quiet, tree-lined New York City walks with historic architecture, neighborhood stops, and saved walks.",
+  "version": "1.0.5",
+  "description": "Plan sunlit, quiet, tree-lined walks in New York City (nyc), San Francisco (sf), and Paris (paris) with historic architecture and neighborhood stops.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
     "promenade": {

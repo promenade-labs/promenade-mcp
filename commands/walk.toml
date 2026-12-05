@@ -1,6 +1,6 @@
-description = "Plan a sunlit, quiet, tree-lined New York City walk or circular loop with Promenade"
+description = "Plan a sunlit, quiet, tree-lined walk or loop with Promenade"
 prompt = """
-Use the `promenade` MCP server tools (`plan_nyc_walk` for point-to-point walks, `plan_flanerie_loop` for circular loops, `lookup_lpc_landmarks`, or `find_verified_stop`) to fulfill this NYC walking request:
+Use the `promenade` MCP server tools (`plan_nyc_walk`, `plan_flanerie_loop`, `lookup_lpc_landmarks`, or `find_verified_stop`) for this walking request. Pass the live `metro` ID advertised by the server for a city outside New York City.
 
 {{args}}
 

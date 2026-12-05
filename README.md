@@ -1,11 +1,11 @@
 # Promenade
 
-Plan sunlit, quiet, tree-lined walks and circular Flânerie loops across all five boroughs of New York City — weighted for direct sunlight, street tree canopy, low traffic, flat or hilly grades, NYC Landmarks Preservation Commission architecture, and independent cafés, bakeries, bookshops, and gardens.
+Plan sunlit, quiet, tree-lined walks and Flânerie loops past designated landmarks and independent cafés, bookshops, and gardens across New York City (`nyc`, default), San Francisco (`sf`), and Paris (`paris`). The server also lists its live cities dynamically at initialization.
 
 - **Website & Interactive Map:** [https://promenade.city](https://promenade.city)
 - **Privacy Policy & Support:** [Privacy Policy](https://promenade.city/privacy) · [Support](https://promenade.city/support)
 - **Remote Streamable HTTP MCP Endpoint:** `https://promenade.city/mcp` (`city.promenade/promenade`)
-- **Authentication:** Works immediately with **no login required** for 85+ pre-solved NYC walks, landmark lookups, neighborhood stops, and clickable map links. Optional **OAuth 2.1 + PKCE** connects your Promenade account (`list_saved_walks`, `save_walk`, and live custom routing).
+- **Authentication:** Curated walks, landmarks, neighborhood stops, and map links are public. Optional **OAuth 2.1 + PKCE** connects your Promenade account (`list_saved_walks`, `save_walk`, and live custom routing).
 
 ---
 
@@ -61,12 +61,14 @@ Add `https://promenade.city/mcp` as a custom Remote MCP Connector. Curated walks
 
 ## Tools
 
+Pass `metro` when the walk or lookup is outside New York City (`nyc`, default; e.g., `sf` for San Francisco or `paris` for Paris).
+
 | Tool | Auth | Description |
 | :--- | :--- | :--- |
-| `plan_nyc_walk` | Optional OAuth | Point-to-point NYC walk (`from`, `to`, `prefer` array, `spare_minutes`, `stop`, `stay_in`, `when`, `date`) with interactive map link |
-| `plan_flanerie_loop` | Optional OAuth | Destinationless circular NYC loop (`start`, `minutes`, `prefer` array, `stop`, `stay_in`, `when`, `date`) |
-| `lookup_lpc_landmarks` | Public | Designated NYC Landmarks Preservation Commission buildings near a place |
-| `find_verified_stop` | Public | Independent cafés, bakeries, bookshops, galleries, and gardens near a place |
-| `list_curated_walks` | Public | Browse 85+ pre-solved walks across Manhattan, Brooklyn, Queens, Bronx, and Staten Island (`limit`, `offset`) |
+| `plan_nyc_walk` | Optional OAuth | Point-to-point walk (`metro`, `from`, `to`, `prefer`, `spare_minutes`, `stop`, `stay_in`, `when`, `date`) |
+| `plan_flanerie_loop` | Optional OAuth | Circular walk (`metro`, `start`, `minutes`, `prefer`, `stop`, `stay_in`, `when`, `date`) |
+| `lookup_lpc_landmarks` | Public | Designated buildings near a place (`metro`, `near`, `radius_m`) |
+| `find_verified_stop` | Public | Independent cafés, bakeries, bookshops, galleries, and gardens (`metro`, `near`, `category`, `radius_m`) |
+| `list_curated_walks` | Public | Browse a city's curated walks (`metro`, `borough`, `mode`, `limit`, `offset`) |
 | `list_saved_walks` | OAuth 2.1 | List walks saved to your Promenade account |
-| `save_walk` | OAuth 2.1 | Save a planned walk (`walk_url` or `from`/`to`) to your Promenade account |
+| `save_walk` | OAuth 2.1 | Save a planned walk (`walk_url`, or `from`/`to`/`mode`/`title`) to your Promenade account |

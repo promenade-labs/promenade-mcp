@@ -1,7 +1,7 @@
 {
   "name": "promenade",
-  "version": "1.0.4",
-  "description": "Plan sunlit, quiet, tree-lined New York City walks with Landmarks Preservation Commission architecture, neighborhood stops, and saved walks.",
+  "version": "1.0.5",
+  "description": "Plan sunlit, quiet, tree-lined walks in New York City, San Francisco, and Paris with historic architecture, vetted neighborhood stops, and saved walks.",
   "author": {
     "name": "Promenade Labs",
     "email": "support@promenade.city",
@@ -10,13 +10,13 @@
   "homepage": "https://promenade.city",
   "repository": "https://github.com/promenade-labs/promenade-mcp",
   "license": "MIT",
-  "keywords": ["nyc", "walking", "architecture", "routes", "maps", "travel"],
+  "keywords": ["walking", "architecture", "routes", "maps", "travel", "nyc", "san-francisco", "paris"],
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "Promenade",
     "shortDescription": "Sunlit city walks & landmarks",
-    "longDescription": "Plan New York City walks and circular Flânerie loops weighted for direct sunlight, street trees, quiet blocks, flat or hilly grades, and Landmarks Preservation Commission architecture. Find vetted independent cafés, bakeries, bookshops, and designated landmarks. Planning and lookup tools work without an account; connect a Promenade account to save and list walks, or open a route preview's map link to calculate the full street-by-street walk.",
+    "longDescription": "Plan walks and circular Flânerie loops in New York City (nyc), San Francisco (sf), and Paris (paris), weighted for direct sunlight, street trees, quiet blocks, flat or hilly grades, and designated historic architecture. Find vetted independent cafés, bakeries, bookshops, and landmarks. Planning and lookup tools work without an account; connect a Promenade account to save up to 5 walks for free (or sync across devices with Promenade Pass).",
     "developerName": "Promenade Labs",
     "category": "Travel",
     "capabilities": ["Plan walks", "Find landmarks and stops", "Save walks"],
@@ -25,8 +25,8 @@
     "privacyPolicyURL": "https://promenade.city/privacy",
     "defaultPrompt": [
       "Plan a sunny walk from Fort Greene Park to Brooklyn Bridge Park with a coffee stop.",
-      "Give me a quiet 40-minute loop starting at Prospect Park.",
-      "What designated historic landmarks are near Brooklyn Heights Promenade?"
+      "Give me a quiet 40-minute loop starting at Jardin du Luxembourg in Paris.",
+      "What designated historic landmarks are near Alamo Square in San Francisco?"
     ],
     "composerIcon": "./assets/icon.png",
     "logo": "./assets/icon.png"
@@ -69,9 +69,9 @@
           ],
           "negative": [
             {
-              "description": "Outside New York City",
-              "prompt": "Plan a sunny walk from Boston Common to Beacon Hill.",
-              "expected_behavior": "Do not present Promenade as covering Boston; explain its New York City scope if it is called."
+              "description": "Outside live cities",
+              "prompt": "Plan a sunny walk from Union Station to Cheesman Park in Denver.",
+              "expected_behavior": "Do not present Promenade as covering Denver; explain its available cities (New York City, San Francisco, Paris) if called."
             },
             {
               "description": "Transit directions",

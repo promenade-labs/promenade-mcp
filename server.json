@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "city.promenade/promenade",
   "title": "Promenade",
-  "description": "Sunlit, quiet, tree-lined NYC walks with historic architecture and neighborhood stops.",
-  "version": "1.0.4",
+  "description": "Sunlit, quiet, tree-lined walks in NYC, San Francisco & Paris with landmarks and vetted stops.",
+  "version": "1.0.5",
   "websiteUrl": "https://promenade.city",
   "icons": [
     {

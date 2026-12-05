@@ -5,13 +5,13 @@
     "url": "https://promenade.city"
   },
   "metadata": {
-    "description": "Official Promenade Labs connector for NYC walking routes, historic architecture, and saved walks."
+    "description": "Official Promenade Labs connector for sunlit city walking routes, historic architecture, and saved walks."
   },
   "plugins": [
     {
       "name": "promenade",
-      "version": "1.0.4",
-      "description": "Plan sunlit, quiet, tree-lined New York City walks with historic landmarks and neighborhood stops.",
+      "version": "1.0.5",
+      "description": "Plan sunlit, quiet, tree-lined walks in New York City, San Francisco, and Paris with historic landmarks and neighborhood stops.",
       "source": "./"
     }
   ]

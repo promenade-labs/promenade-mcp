@@ -4,7 +4,7 @@
 # option and entering the same endpoint.
 name: promenade
 displayName: Promenade
-description: Sunlit, quiet, tree-lined NYC walks with historic architecture and neighborhood stops.
+description: Sunlit, quiet, tree-lined walks in NYC, San Francisco & Paris with landmarks and vetted stops.
 homepage: https://promenade.city
 repository: https://github.com/promenade-labs/promenade-mcp
 remote:
